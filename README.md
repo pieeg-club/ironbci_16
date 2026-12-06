@@ -8,7 +8,9 @@ Open-source wireless BCI · 2 × TI ADS1299 · STM32WB55 · Bluetooth LE 5 · EE
 
 [Docs](https://docs.pieeg.com/hardware/devices/ironbci-16) · [Store](https://pieeg.com/store/ironbci-16) · [Kickstarter](https://www.kickstarter.com/projects/42415505/pieeg-xr-neural-face-interface-for-spatial-computing) · [PiEEG Cloud](https://pieeg.com/cloud) · [Discord](https://discord.gg/5Ps24p47)
 
-<img src="https://raw.githubusercontent.com/pieeg-club/PiEEG-docs/main/public/images/hardware/2026/14/ironbci16_board_photo.webp" alt="IronBCI-16 two-board stack" width="480">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/pieeg-club/IronBCI_16/main/images/ironbci.png" alt="IronBCI-16 from three sides" width="100%">
+</p>
 
 </div>
 
